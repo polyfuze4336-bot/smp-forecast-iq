@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-05-07T15:59:52.732576+08:00",
+  "date_range": {
+    "start": "2026-05-01",
+    "end": "2026-05-07"
+  },
+  "sources": [
+    {
+      "source": "smp",
+      "name": "Single Buyer SMP",
+      "url": "https://singlebuyer.com.my/market/market-data/system-marginal-price",
+      "last_ingested": "2026-05-07T15:59:52.377039+08:00",
+      "row_count": 336,
+      "ingestion_mode": "C",
+      "mode_description": "Synthetic realistic data (demo / offline fallback)",
+      "data_quality_status": "ok",
+      "warnings": [
+        "Synthetic data in use \u2014 replace with live ingestion for production"
+      ],
+      "error": null
+    },
+    {
+      "source": "demand",
+      "name": "Single Buyer Demand",
+      "url": "https://singlebuyer.com.my/market/market-data/demand",
+      "last_ingested": "2026-05-07T15:59:52.665420+08:00",
+      "row_count": 336,
+      "ingestion_mode": "C",
+      "mode_description": "Synthetic realistic data (demo / offline fallback)",
+      "data_quality_status": "ok",
+      "warnings": [
+        "Synthetic data in use \u2014 replace with live ingestion for production"
+      ],
+      "error": null
+    },
+    {
+      "source": "supply",
+      "name": "Single Buyer Supply",
+      "url": "https://singlebuyer.com.my/market/market-data/supply",
+      "last_ingested": "2026-05-07T15:59:52.684130+08:00",
+      "row_count": 7,
+      "ingestion_mode": "C",
+      "mode_description": "Synthetic realistic data (demo / offline fallback)",
+      "data_quality_status": "ok",
+      "warnings": [
+        "Synthetic data in use \u2014 replace with live ingestion for production"
+      ],
+      "error": null
+    },
+    {
+      "source": "gso",
+      "name": "GSO System Generation Profile",
+      "url": "https://www.gso.org.my/SystemData/CurrentGen.aspx",
+      "last_ingested": "2026-05-07T15:59:52.696971+08:00",
+      "row_count": 1008,
+      "ingestion_mode": "C",
+      "mode_description": "Synthetic realistic data (demo / offline fallback)",
+      "data_quality_status": "ok",
+      "warnings": [
+        "Synthetic data in use \u2014 replace with live ingestion for production"
+      ],
+      "error": null
+    },
+    {
+      "source": "fuel",
+      "name": "Fuel / Generator Operating Costs",
+      "url": "https://api.worldbank.org/v2/en/indicator/PCOALAUUSDM",
+      "last_ingested": "2026-05-07T15:59:52.724197+08:00",
+      "row_count": 1,
+      "ingestion_mode": "C",
+      "mode_description": "Synthetic realistic data (demo / offline fallback)",
+      "data_quality_status": "ok",
+      "warnings": [
+        "Synthetic data in use \u2014 replace with live ingestion for production"
+      ],
+      "error": null
+    }
+  ]
+}

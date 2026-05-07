@@ -1,0 +1,174 @@
+{
+  "run": {
+    "trained_at": "2026-05-07T08:40:53.745942+00:00",
+    "backend": "randomforest",
+    "horizons": [
+      "1d",
+      "7d",
+      "30d",
+      "90d"
+    ],
+    "input_path": "C:\\Users\\mkhalib\\OneDrive - Microsoft\\Desktop\\VScode App\\SMB Singlebuyer\\smp-forecast-iq\\data\\curated\\smp_training_dataset.parquet",
+    "feature_count": 44,
+    "ci_lower_pct": 10,
+    "ci_upper_pct": 90
+  },
+  "horizons": {
+    "1d": {
+      "horizon": "1d",
+      "target_column": "horizon_1d",
+      "backend": "randomforest",
+      "ci_lower_pct": 10,
+      "ci_upper_pct": 90,
+      "split": {
+        "total_rows": 52278,
+        "train_rows": 36594,
+        "val_rows": 7842,
+        "test_rows": 7842,
+        "train_end": "2025-06-14",
+        "val_end": "2025-11-24",
+        "test_start": "2025-11-24",
+        "test_end": "2026-05-07",
+        "feature_count": 44
+      },
+      "train": {
+        "mae": 3.666,
+        "rmse": 7.147,
+        "mape": 1.924,
+        "r2": 0.9612,
+        "directional_accuracy": 0.991
+      },
+      "val": {
+        "mae": 10.461,
+        "rmse": 13.91,
+        "mape": 5.727,
+        "r2": 0.7951,
+        "directional_accuracy": 0.9706
+      },
+      "test": {
+        "mae": 13.24,
+        "rmse": 16.959,
+        "mape": 8.294,
+        "r2": 0.5462,
+        "directional_accuracy": 0.9596
+      }
+    },
+    "7d": {
+      "horizon": "7d",
+      "target_column": "horizon_7d",
+      "backend": "randomforest",
+      "ci_lower_pct": 10,
+      "ci_upper_pct": 90,
+      "split": {
+        "total_rows": 52019,
+        "train_rows": 36413,
+        "val_rows": 7803,
+        "test_rows": 7803,
+        "train_end": "2025-06-10",
+        "val_end": "2025-11-20",
+        "test_start": "2025-11-20",
+        "test_end": "2026-05-01",
+        "feature_count": 44
+      },
+      "train": {
+        "mae": 0.664,
+        "rmse": 1.361,
+        "mape": 0.343,
+        "r2": 0.9959,
+        "directional_accuracy": 0.9994
+      },
+      "val": {
+        "mae": 9.292,
+        "rmse": 10.188,
+        "mape": 5.01,
+        "r2": 0.6815,
+        "directional_accuracy": 0.9746
+      },
+      "test": {
+        "mae": 8.875,
+        "rmse": 11.022,
+        "mape": 5.578,
+        "r2": -1.0814,
+        "directional_accuracy": 0.9715
+      }
+    },
+    "30d": {
+      "horizon": "30d",
+      "target_column": "horizon_30d",
+      "backend": "randomforest",
+      "ci_lower_pct": 10,
+      "ci_upper_pct": 90,
+      "split": {
+        "total_rows": 51025,
+        "train_rows": 35717,
+        "val_rows": 7654,
+        "test_rows": 7654,
+        "train_end": "2025-05-27",
+        "val_end": "2025-11-02",
+        "test_start": "2025-11-02",
+        "test_end": "2026-04-11",
+        "feature_count": 44
+      },
+      "train": {
+        "mae": 0.314,
+        "rmse": 0.536,
+        "mape": 0.166,
+        "r2": 0.9992,
+        "directional_accuracy": 0.9999
+      },
+      "val": {
+        "mae": 8.164,
+        "rmse": 9.926,
+        "mape": 4.607,
+        "r2": 0.632,
+        "directional_accuracy": 0.9779
+      },
+      "test": {
+        "mae": 10.445,
+        "rmse": 11.179,
+        "mape": 6.45,
+        "r2": -5.9037,
+        "directional_accuracy": 0.9729
+      }
+    },
+    "90d": {
+      "horizon": "90d",
+      "target_column": "horizon_90d",
+      "backend": "randomforest",
+      "ci_lower_pct": 10,
+      "ci_upper_pct": 90,
+      "split": {
+        "total_rows": 48433,
+        "train_rows": 33903,
+        "val_rows": 7265,
+        "test_rows": 7265,
+        "train_end": "2025-04-19",
+        "val_end": "2025-09-17",
+        "test_start": "2025-09-17",
+        "test_end": "2026-02-16",
+        "feature_count": 44
+      },
+      "train": {
+        "mae": 0.123,
+        "rmse": 0.248,
+        "mape": 0.065,
+        "r2": 0.9998,
+        "directional_accuracy": 1.0
+      },
+      "val": {
+        "mae": 6.093,
+        "rmse": 7.453,
+        "mape": 3.312,
+        "r2": 0.6268,
+        "directional_accuracy": 0.9824
+      },
+      "test": {
+        "mae": 11.111,
+        "rmse": 11.278,
+        "mape": 6.818,
+        "r2": -42.0511,
+        "directional_accuracy": 0.9724
+      }
+    }
+  }
+}

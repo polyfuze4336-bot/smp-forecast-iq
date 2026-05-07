@@ -1,0 +1,490 @@
+{
+  "1d": [
+    {
+      "feature": "dow_sin",
+      "importance": 0.1796
+    },
+    {
+      "feature": "mon_cos",
+      "importance": 0.177172
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.14537
+    },
+    {
+      "feature": "available_capacity_mw",
+      "importance": 0.0818
+    },
+    {
+      "feature": "smp_roll_avg_7d",
+      "importance": 0.072789
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.046132
+    },
+    {
+      "feature": "demand_roll_avg_7d",
+      "importance": 0.044152
+    },
+    {
+      "feature": "is_public_holiday",
+      "importance": 0.031982
+    },
+    {
+      "feature": "smp_roll_std_7d",
+      "importance": 0.02846
+    },
+    {
+      "feature": "demand_roll_avg_24p",
+      "importance": 0.024798
+    },
+    {
+      "feature": "hour_cos",
+      "importance": 0.020623
+    },
+    {
+      "feature": "hour",
+      "importance": 0.019211
+    },
+    {
+      "feature": "gas_price_index",
+      "importance": 0.014827
+    },
+    {
+      "feature": "fuel_pressure",
+      "importance": 0.014242
+    },
+    {
+      "feature": "rainfall_proxy",
+      "importance": 0.013567
+    },
+    {
+      "feature": "dow_cos",
+      "importance": 0.01185
+    },
+    {
+      "feature": "smp_roll_avg_24p",
+      "importance": 0.008298
+    },
+    {
+      "feature": "month",
+      "importance": 0.008279
+    },
+    {
+      "feature": "oil_price_index",
+      "importance": 0.006819
+    },
+    {
+      "feature": "smp_lag_1",
+      "importance": 0.005878
+    },
+    {
+      "feature": "coal_price_index",
+      "importance": 0.005475
+    },
+    {
+      "feature": "mon_sin",
+      "importance": 0.004592
+    },
+    {
+      "feature": "smp_lag_24",
+      "importance": 0.004343
+    },
+    {
+      "feature": "demand_mw",
+      "importance": 0.004055
+    },
+    {
+      "feature": "demand_lag_24",
+      "importance": 0.003429
+    },
+    {
+      "feature": "smp_roll_std_24p",
+      "importance": 0.003342
+    },
+    {
+      "feature": "demand_lag_1",
+      "importance": 0.003325
+    },
+    {
+      "feature": "reserve_margin",
+      "importance": 0.00228
+    },
+    {
+      "feature": "reserve_margin_pct",
+      "importance": 0.002176
+    },
+    {
+      "feature": "demand_supply_gap",
+      "importance": 0.001532
+    }
+  ],
+  "7d": [
+    {
+      "feature": "mon_cos",
+      "importance": 0.413614
+    },
+    {
+      "feature": "smp_roll_avg_7d",
+      "importance": 0.201863
+    },
+    {
+      "feature": "rainfall_proxy",
+      "importance": 0.066473
+    },
+    {
+      "feature": "fuel_pressure",
+      "importance": 0.059004
+    },
+    {
+      "feature": "demand_roll_avg_7d",
+      "importance": 0.055686
+    },
+    {
+      "feature": "gas_price_index",
+      "importance": 0.049937
+    },
+    {
+      "feature": "smp_roll_std_7d",
+      "importance": 0.042762
+    },
+    {
+      "feature": "month",
+      "importance": 0.034111
+    },
+    {
+      "feature": "mon_sin",
+      "importance": 0.024462
+    },
+    {
+      "feature": "available_capacity_mw",
+      "importance": 0.015168
+    },
+    {
+      "feature": "coal_price_index",
+      "importance": 0.012725
+    },
+    {
+      "feature": "oil_price_index",
+      "importance": 0.010876
+    },
+    {
+      "feature": "is_public_holiday",
+      "importance": 0.003106
+    },
+    {
+      "feature": "dow_sin",
+      "importance": 0.003001
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.002252
+    },
+    {
+      "feature": "dow_cos",
+      "importance": 0.002147
+    },
+    {
+      "feature": "smp_roll_std_24p",
+      "importance": 0.000815
+    },
+    {
+      "feature": "temperature_proxy",
+      "importance": 0.000484
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.00038
+    },
+    {
+      "feature": "smp_roll_avg_24p",
+      "importance": 0.000285
+    },
+    {
+      "feature": "demand_roll_avg_24p",
+      "importance": 0.000188
+    },
+    {
+      "feature": "demand_lag_24",
+      "importance": 7.2e-05
+    },
+    {
+      "feature": "demand_supply_gap",
+      "importance": 5.9e-05
+    },
+    {
+      "feature": "gas_x_demand_gap",
+      "importance": 5.1e-05
+    },
+    {
+      "feature": "hour",
+      "importance": 5.1e-05
+    },
+    {
+      "feature": "hour_cos",
+      "importance": 5e-05
+    },
+    {
+      "feature": "smp_lag_24",
+      "importance": 3.3e-05
+    },
+    {
+      "feature": "demand_lag_1",
+      "importance": 3e-05
+    },
+    {
+      "feature": "smp_lag_48",
+      "importance": 3e-05
+    },
+    {
+      "feature": "smp_lag_168",
+      "importance": 2.9e-05
+    }
+  ],
+  "30d": [
+    {
+      "feature": "mon_cos",
+      "importance": 0.421559
+    },
+    {
+      "feature": "smp_roll_avg_7d",
+      "importance": 0.19089
+    },
+    {
+      "feature": "mon_sin",
+      "importance": 0.086166
+    },
+    {
+      "feature": "month",
+      "importance": 0.069528
+    },
+    {
+      "feature": "rainfall_proxy",
+      "importance": 0.06532
+    },
+    {
+      "feature": "gas_price_index",
+      "importance": 0.03781
+    },
+    {
+      "feature": "demand_roll_avg_7d",
+      "importance": 0.035132
+    },
+    {
+      "feature": "fuel_pressure",
+      "importance": 0.028402
+    },
+    {
+      "feature": "oil_price_index",
+      "importance": 0.021988
+    },
+    {
+      "feature": "coal_price_index",
+      "importance": 0.016893
+    },
+    {
+      "feature": "smp_roll_std_7d",
+      "importance": 0.016667
+    },
+    {
+      "feature": "available_capacity_mw",
+      "importance": 0.005065
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.001468
+    },
+    {
+      "feature": "dow_sin",
+      "importance": 0.001119
+    },
+    {
+      "feature": "dow_cos",
+      "importance": 0.00065
+    },
+    {
+      "feature": "temperature_proxy",
+      "importance": 0.000519
+    },
+    {
+      "feature": "is_public_holiday",
+      "importance": 0.000305
+    },
+    {
+      "feature": "smp_roll_std_24p",
+      "importance": 0.000167
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 6.8e-05
+    },
+    {
+      "feature": "smp_roll_avg_24p",
+      "importance": 5.1e-05
+    },
+    {
+      "feature": "demand_roll_avg_24p",
+      "importance": 4.4e-05
+    },
+    {
+      "feature": "hour_cos",
+      "importance": 3e-05
+    },
+    {
+      "feature": "hour",
+      "importance": 2.7e-05
+    },
+    {
+      "feature": "demand_lag_24",
+      "importance": 1.4e-05
+    },
+    {
+      "feature": "smp_lag_24",
+      "importance": 1.1e-05
+    },
+    {
+      "feature": "smp_lag_48",
+      "importance": 1.1e-05
+    },
+    {
+      "feature": "gas_x_demand_gap",
+      "importance": 9e-06
+    },
+    {
+      "feature": "temp_x_demand",
+      "importance": 8e-06
+    },
+    {
+      "feature": "smp_lag_168",
+      "importance": 8e-06
+    },
+    {
+      "feature": "solar_generation_mw",
+      "importance": 8e-06
+    }
+  ],
+  "90d": [
+    {
+      "feature": "month",
+      "importance": 0.437451
+    },
+    {
+      "feature": "mon_sin",
+      "importance": 0.183054
+    },
+    {
+      "feature": "mon_cos",
+      "importance": 0.178869
+    },
+    {
+      "feature": "rainfall_proxy",
+      "importance": 0.033527
+    },
+    {
+      "feature": "oil_price_index",
+      "importance": 0.030146
+    },
+    {
+      "feature": "smp_roll_avg_7d",
+      "importance": 0.028185
+    },
+    {
+      "feature": "fuel_pressure",
+      "importance": 0.024865
+    },
+    {
+      "feature": "gas_price_index",
+      "importance": 0.023056
+    },
+    {
+      "feature": "demand_roll_avg_7d",
+      "importance": 0.021894
+    },
+    {
+      "feature": "coal_price_index",
+      "importance": 0.017829
+    },
+    {
+      "feature": "available_capacity_mw",
+      "importance": 0.010391
+    },
+    {
+      "feature": "smp_roll_std_7d",
+      "importance": 0.009607
+    },
+    {
+      "feature": "is_public_holiday",
+      "importance": 0.00031
+    },
+    {
+      "feature": "dow_sin",
+      "importance": 0.000234
+    },
+    {
+      "feature": "dow_cos",
+      "importance": 0.000208
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.000196
+    },
+    {
+      "feature": "smp_roll_std_24p",
+      "importance": 5.8e-05
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 3e-05
+    },
+    {
+      "feature": "smp_roll_avg_24p",
+      "importance": 2.1e-05
+    },
+    {
+      "feature": "demand_roll_avg_24p",
+      "importance": 1e-05
+    },
+    {
+      "feature": "demand_lag_24",
+      "importance": 7e-06
+    },
+    {
+      "feature": "gas_x_demand_gap",
+      "importance": 6e-06
+    },
+    {
+      "feature": "demand_supply_gap",
+      "importance": 5e-06
+    },
+    {
+      "feature": "solar_generation_mw",
+      "importance": 4e-06
+    },
+    {
+      "feature": "hour",
+      "importance": 4e-06
+    },
+    {
+      "feature": "hour_cos",
+      "importance": 3e-06
+    },
+    {
+      "feature": "gas_generation_mw",
+      "importance": 3e-06
+    },
+    {
+      "feature": "renewable_mix_pct",
+      "importance": 3e-06
+    },
+    {
+      "feature": "smp_lag_48",
+      "importance": 2e-06
+    },
+    {
+      "feature": "smp_lag_24",
+      "importance": 2e-06
+    }
+  ]
+}

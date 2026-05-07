@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Apple-Inspired Light Mode Global Styles ──────────────────────────────── */
+
+:root {
+  --radius-card: 16px;
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --blur-frosted: 20px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* ─── Glassmorphism utility ─────────────────────────────────────────────────── */
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(var(--blur-frosted)) saturate(1.8);
+    -webkit-backdrop-filter: blur(var(--blur-frosted)) saturate(1.8);
+    @apply border border-white/60;
+  }
+
+  .glass-dark {
+    background: rgba(15, 23, 42, 0.80);
+    backdrop-filter: blur(var(--blur-frosted)) saturate(1.5);
+    -webkit-backdrop-filter: blur(var(--blur-frosted)) saturate(1.5);
+    @apply border border-white/10;
+  }
+
+  .section-label {
+    @apply text-xs font-semibold uppercase tracking-widest text-slate-400;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 50%, #fefce8 100%);
+  }
+
+  .stat-card {
+    @apply bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 transition-all duration-200;
+  }
+
+  .stat-card:hover {
+    @apply shadow-md -translate-y-0.5;
+  }
+
+  .tab-button {
+    @apply px-4 py-2 rounded-lg text-sm font-medium transition-all duration-150;
+  }
+
+  .tab-button-active {
+    @apply bg-blue-600 text-white shadow-sm;
+  }
+
+  .tab-button-inactive {
+    @apply text-slate-600 hover:text-slate-900 hover:bg-slate-100;
+  }
+
+  .metric-pill {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+
+/* ─── Apple-Inspired Global Styles ─────────────────────────────────────────── */
+
+:root {
+  --radius-card: 16px;
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --blur-frosted: 24px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* System font rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* ─── Glass Morphism Utility ────────────────────────────────────────────────── */
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+
+  .glass-card {
+    @apply bg-white/8 backdrop-blur-xl border border-white/10 rounded-2xl shadow-floating;
+    background: rgba(44, 44, 46, 0.72);
+    backdrop-filter: blur(var(--blur-frosted)) saturate(1.8);
+    -webkit-backdrop-filter: blur(var(--blur-frosted)) saturate(1.8);
+  }
+
+  .glass-card-light {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(var(--blur-frosted)) saturate(1.8);
+    -webkit-backdrop-filter: blur(var(--blur-frosted)) saturate(1.8);
+    @apply border border-black/5 rounded-2xl shadow-card;
+  }
+
+  /* Apple-style section header */
+  .section-header {
+    @apply text-xs font-semibold uppercase tracking-widest text-label-secondary;
+    letter-spacing: 0.08em;
+  }
+
+  /* Price value display */
+  .price-display {
+    @apply font-mono tabular-nums text-right;
+    font-feature-settings: "tnum";
+  }
+
+  /* Metric badge */
+  .metric-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  .metric-badge-green {
+    @apply metric-badge bg-price-low/15 text-price-low;
+  }
+
+  .metric-badge-yellow {
+    @apply metric-badge bg-price-mid/15 text-price-mid;
+  }
+
+  .metric-badge-red {
+    @apply metric-badge bg-price-high/15 text-price-high;
+  }
+
+  /* Interactive card hover */
+  .interactive-card {
+    @apply transition-all duration-300 cursor-pointer;
+  }
+  .interactive-card:hover {
+    @apply -translate-y-0.5 shadow-card-hover;
+  }
+
+  /* Subtle divider */
+  .divider {
+    @apply border-t border-white/8;
+  }
+}
+
+/* ─── Custom Scrollbar (WebKit) ─────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ─── Recharts Overrides ─────────────────────────────────────────────────────── */
+
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: rgba(255, 255, 255, 0.06);
+}
+
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
+
+.recharts-default-tooltip {
+  background: rgba(44, 44, 46, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(16px) !important;
+}
